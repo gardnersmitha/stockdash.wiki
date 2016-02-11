@@ -1,10 +1,14 @@
 ##User Stories
 
+###### Master Story
+As an individual investor with limited time, I want one interface where I can review, manage, and make decisions on stocks that come across my radar, so that I can save time and more systematically inform my investment decisions.
+
+###### Detail Stories
 When I log in, I want to see a list of stocks that have been aggregated for me so I can quickly and reliably make decisions about what to do with them. 
 
 When I'm looking at the list of stocks, I want to know where they came from and what got them back on my list today, so that I can inform my next decision. 
 
-When I'm looking at the list, I want to be able to filter by source so that I can 
+When I'm looking at the list, I want to be able to filter by source so that I can limit the number of stocks I'm looking at to a single context.
 
 When I make a decision, I want to be able to tell the system that decision as quickly as possible so that I can process a good deal of stocks in a short amount of time. 
 
